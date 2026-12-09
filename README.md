@@ -11,7 +11,8 @@ novelty/primacy check, segment reversals, and a guardrail.
 11.88% (treatment), an absolute lift of **−0.16 pp** (95% CI −0.39 to +0.08),
 z = −1.31, **p = 0.19**. No evidence the new page helps, the point estimate is
 slightly negative, and the test had the traffic to detect a lift of 0.34 pp,
-a little over half the 0.6 pp the team said it would care about. Keep the old page.
+a little over half the 0.6 pp minimum effect of interest set before the analysis.
+Keep the old page.
 
 ## Findings at a glance
 
@@ -99,7 +100,7 @@ analysis/charts/      generated figures
 - **Segment cuts are exploratory.** Country and weekday slices are
   Bonferroni-corrected and should be read as hypotheses, not findings.
 - **The null depends on the power framing.** This test is well-powered for the
-  +0.6 pp effect the team cared about, which is what makes "no effect"
+  +0.6 pp effect of interest, which is what makes "no effect"
   informative rather than inconclusive; a smaller effect of interest would be a
   different memo.
 - **No CUPED / regression adjustment.** The dataset carries no pre-period
